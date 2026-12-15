@@ -3,10 +3,10 @@
 <p>
   Hi, I'm Graziele! A Computer Science student from Brazil.
 
-  - 🌱 I’m currently studying Computer Science at Unicamp;
-  - 🍀 Certified IT technician from CEMEP;
-  - 🌿 Looking for my first job opportunity in tech industry;
-  - 🌸 I love combining art and technology!
+  -  I’m currently studying Computer Science at Unicamp;
+  -  Certified IT technician from CEMEP;
+  -  Looking for my first job opportunity in tech industry;
+  -  I love combining art and technology!
 </p>
 
 <!-- Links -->
@@ -17,8 +17,8 @@
 <!-- GithubStats -->
 ![GTonholi GitHub stats](https://github-readme-stats.vercel.app/api?username=gtonholi&show_icons=true&theme=merko)
 
-<div data-importer="image" align="center">
- <img data-importer="image" height="400"  src="https://static.vecteezy.com/system/resources/previews/059/536/069/non_2x/lush-green-jungle-vines-on-wooden-branch-isolated-on-transparent-background-free-png.png" />
+<div data-importer="image" align="repeat">
+ <img data-importer="image" height="300"  src="https://static.vecteezy.com/system/resources/previews/059/536/069/non_2x/lush-green-jungle-vines-on-wooden-branch-isolated-on-transparent-background-free-png.png" />
 </div>
 
 <!-- Portfolio -->
