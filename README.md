@@ -4,7 +4,7 @@
   Hi, I'm Graziele! A Computer Science student from Brazil.
 
   -  I’m currently studying Computer Science at Unicamp;
-  -  Certified IT technician from CEMEP;
+  -  Certified IT technician;
   -  Looking for my first job opportunity in tech industry;
   -  I love combining art and technology!
 </p>
