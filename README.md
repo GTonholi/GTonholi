@@ -4,13 +4,13 @@
     <summary><h1 style="display: inline-block">Hello World</h1></summary>
 </div>
 
-###
+<!--###
 
 <div data-importer="image" align="center">
   <img data-importer="image" height="200" src="https://i.imgflip.com/65efzo.gif"  />
 </div>
 
-###
+###-->
 
 
 <!-- Presentation -->
@@ -33,11 +33,11 @@
 
 <!-- Portfolio -->
 
-<!-- GIF -->
+<!-- GIF 
 <p align="left">
   <img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Imagem">
 </p>
-
+-->
 ## Skills
 <!-- Skills: Programming Languages -->
 
