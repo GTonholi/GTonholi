@@ -26,7 +26,7 @@
 ```
 
 </td>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
 
 ## GitHub Stats
 
